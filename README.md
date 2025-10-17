@@ -134,25 +134,6 @@ A modern Flutter application for tracking live football matches, scores, and lea
 |--------------|---------------|------------------|
 | <img src="screenshots/live_matches.jpg" width="250"> | <img src="screenshots/match_details.jpg" width="250"> | <img src="screenshots/standings.jpg" width="250"> |
 
-## 🚀 Getting Started
-
-### Installation
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/yourusername/football-app.git
-   cd football-app
-   ```
-
-2. Install dependencies:
-   ```bash
-   flutter pub get
-   ```
-
-3. Run the app:
-   ```bash
-   flutter run
-   ```
-
 
 
 
